@@ -1,3 +1,5 @@
+
+
 # FireRedAsr-Streaming
 
 A low-latency realtime ASR based on [FireRedASR](https://github.com/FireRedTeam/FireRedASR) (a SOTA ASR model for Chinese and English speech recognizing)
@@ -7,6 +9,8 @@ A low-latency realtime ASR based on [FireRedASR](https://github.com/FireRedTeam/
 I've read the code of FireRedASR and found by utilizing the mechanism of autoregressive prediction in transformer decoder, we can input audio data into model in advance of the speeking sentence end.
 
 ## How to use
+
+Download the required models into `pretrained_models/` first; see `pretrained_models/README.md`.
 
 See `test.py`
 
